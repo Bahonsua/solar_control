@@ -67,6 +67,7 @@ flutter:
     - assets/images/developer.jpg
     - assets/images/developer2.jpg
     - assets/images/developer3.jpg
+    - assets/charging/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
